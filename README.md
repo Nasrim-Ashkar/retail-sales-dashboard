@@ -1,6 +1,5 @@
-# retail-sales-dashboard# Retail Sales Dashboard
-
-![Dashboard](dashboard.png)
+# Retail Sales Dashboard
+![Dashboard](dashboard.png.png)
 
 ## Problem
 What drives sales across months, product categories and customer groups?
